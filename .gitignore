@@ -1,0 +1,19 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# R package check
+.Rcheck/
+
+# Packrat / renv
+packrat/lib*/
+renv/library/

@@ -1,0 +1,16 @@
+Package: nhanesWorkflow
+Title: Nhanes Database Workflow
+Version: 0.1.0
+Description: A Shiny app for NHANES topic selection, download, cleaning, weighted analysis, figures, tables, and manuscript drafting.
+Authors@R: person("Clinical Tools", role = c("aut", "cre"), email = "example@example.com")
+License: MIT
+Encoding: UTF-8
+Imports:
+    shiny,
+    htmltools,
+    jsonlite,
+    haven,
+    foreign,
+    ggplot2,
+    scales,
+    ragg
