@@ -17,3 +17,6 @@
 # Packrat / renv
 packrat/lib*/
 renv/library/
+
+# BaiduSyncDisk
+*.baiduyun.*
